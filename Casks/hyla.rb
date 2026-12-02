@@ -1,7 +1,7 @@
 cask "hyla" do
-  version "3.31.1"
-  sha256 arm:   "080c7f04616afeb9a6abe59c80337b0aae6d162247ea36b1e9b44c2a77639098",
-         intel: "783291ca4c2bd7e9fdbb3f7a52d642c39b1f783e3e56b594249aa198444e4d74"
+  version "3.32.0"
+  sha256 arm:   "4be24f79472e8c747fc6476dc0685acccb0d6b8863e7df8540cf18d2e0a8913c",
+         intel: "ccfb207cd28aae28830272749026f5bcd7da957e2909260c21614cf9e44fdc5a"
 
   on_arm do
     url "https://github.com/smallnest/hyla/releases/download/v#{version}/hyla-#{version}-arm64.dmg"
